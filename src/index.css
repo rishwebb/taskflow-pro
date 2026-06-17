@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary */
+  --color-primary: #4F6BFF;
+  --color-primary-light: #EBEFFF;
+
+  /* Background / Surface */
+  --color-bg: #F6F7FB;
+  --color-surface: #FFFFFF;
+
+  /* Status */
+  --color-success: #22C55E;
+  --color-success-light: #E2F8E9;
+  --color-warning: #F59E0B;
+  --color-warning-light: #FEF3C7;
+  --color-error: #EF4444;
+  --color-error-light: #FEE2E2;
+
+  /* Text */
+  --color-text-primary: #111827;
+  --color-text-secondary: #6B7280;
+  --color-text-hint: #9CA3AF;
+
+  /* Border */
+  --color-border: #E5E7EB;
+  --color-nav-bg: #111827;
+
+  /* Pastel Stat Cards */
+  --color-pastel-pink: #FFE4E6;
+  --color-pastel-pink-text: #9F1239;
+  --color-pastel-purple: #E0E7FF;
+  --color-pastel-purple-text: #3730A3;
+  --color-pastel-green: #D1FAE5;
+  --color-pastel-green-text: #064E3B;
+  --color-pastel-yellow: #FEF3C7;
+  --color-pastel-yellow-text: #92400E;
+  --color-pastel-blue: #DBEAFE;
+  --color-pastel-blue-text: #1E3A8A;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text-primary);
+    min-height: 100vh;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-text-hint);
+  border-radius: 3px;
+}
